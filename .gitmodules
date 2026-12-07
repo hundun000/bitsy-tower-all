@@ -1,0 +1,9 @@
+[submodule "BitsyCodeFactory"]
+	path = BitsyCodeFactory
+	url = https://github.com/hundun000/BitsyCodeFactory.git
+[submodule "MagicTower"]
+	path = MagicTower
+	url = https://github.com/gdut-yy/MagicTower.git
+[submodule "bitsy-boilerplate"]
+	path = bitsy-boilerplate
+	url = https://github.com/hundun000/bitsy-boilerplate.git
